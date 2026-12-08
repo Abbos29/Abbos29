@@ -1,0 +1,21 @@
+{
+  "type": "normal",
+  "fileName": "calendar.svg",
+  "backgroundColor": "transparent",
+  "foregroundColor": "#1D1D1F",
+  "strongColor": "#0071E3",
+  "weakColor": "#86868B",
+  "radarColor": "#0071E3",
+  "growingAnimation": true,
+  "contribColors": ["#E3E3E8", "#B9D7FA", "#79B4F5", "#2E8BEF", "#0071E3"],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "transparent",
+    "foregroundColor": "#F5F5F7",
+    "strongColor": "#0A84FF",
+    "weakColor": "#8E8E93",
+    "radarColor": "#0A84FF",
+    "growingAnimation": true,
+    "contribColors": ["#2A2D33", "#123A63", "#11589F", "#0A84FF", "#64B5FF"]
+  }
+}
